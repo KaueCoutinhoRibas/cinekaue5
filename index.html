@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineKaue</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cine<span>Kauê</span></h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#filmes-container">Meus Favoritos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Bem-vindo ao MAIOR catálogo pessoal de filmes que eu (Kauê) gosto.</h2>
+        </section>
+            <section id="busca-externa">
+    <div class="form-container">
+        <h3>Explorar Novos Filmes (API)</h3>
+        <div class="search-box">
+            <input type="text" id="input-busca" placeholder="Digite o nome de um filme...">
+            <button id="btn-buscar">Buscar na Web</button>
+        </div>
+        <div id="loading" style="display: none; color: #d10000; margin-top: 10px;">Buscando...</div>
+    </div>
+</section>
+        <section id="cadastro">
+            <div class="form-container">
+                <h3>Adicionar Novo Filme</h3>
+                <form id="filme-form">
+                    <input type="text" id="input-titulo" placeholder="Título do Filme" required>
+                    <input type="number" id="input-ano" placeholder="Ano de Lançamento" required>
+                    <input type="url" id="input-poster" placeholder="URL do Poster (link da imagem)" required>
+                    <button type="submit">Adicionar à Coleção</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="filmes-container" class="grid-container">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Projeto Integrador - Aplicação Web</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
